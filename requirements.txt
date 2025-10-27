@@ -1,3 +1,6 @@
 selenium
 pandas
 openpyxl
+requests
+fuzzywuzzy
+bs4

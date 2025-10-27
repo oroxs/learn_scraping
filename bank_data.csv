@@ -1,0 +1,20 @@
+﻿nama,jenis,izin,tanggal_izin,npl,car,alamat,npl_cleaned,car_cleaned,jenis_standardized
+PT Bank Central Asia Tbk,Bank Umum,KEP-015/DIR/1957,21 Februari 1957,1.8%,24.5%,"Menara BCA, Jl. MH Thamrin No.1, Jakarta Pusat",1.8,24.5,Bank Umum
+PT. Bank Mandiri (Persero) Tbk.,Bank Umum,KEP-031/DIR/1998,2 Oktober 1998,2.1%,22.8%,"Plaza Mandiri, Jl. Gatot Subroto Kav. 36-38, Jakarta Selatan",2.1,22.8,Bank Umum
+PT Bank Rakyat Indonesia Tbk,Bank Umum,KEP-012/DIR/1895,16 Desember 1895,2.3%,23.1%,"Gedung BRI 1, Jl. Jend. Sudirman Kav. 44-46, Jakarta Pusat",2.3,23.1,Bank Umum
+PT Bank Negara Indonesia Tbk,Bank Umum,KEP-021/DIR/1946,5 Juli 1946,2.8%,20.5%,"Gedung BNI, Jl. Jend. Sudirman Kav. 1, Jakarta Pusat",2.8,20.5,Bank Umum
+PT Bank Syariah Indonesia Tbk,Bank Syariah,KEP-048/DIR/2021,1 Februari 2021,2.0%,21.7%,"Gedung Tempo Pavilion 1, Jl. HR Rasuna Said, Jakarta Selatan",2.0,21.7,Bank Syariah
+PT Bank CIMB Niaga Tbk,Bank Umum,KEP-029/DIR/1955,26 September 1955,3.1%,19.8%,"Graha CIMB Niaga, Jl. Jend. Sudirman Kav. 58, Jakarta Selatan",3.1,19.8,Bank Umum
+PT Bank Danamon Indonesia Tbk,Bank Umum,KEP-035/DIR/1956,16 Juli 1956,2.9%,22.3%,"Menara Bank Danamon, Jl. Prof. Dr. Satrio Kav. 1, Jakarta Selatan",2.9,22.3,Bank Umum
+PT Bank Permata Tbk,Bank Umum,KEP-042/DIR/2002,18 Maret 2002,2.5%,20.9%,"World Trade Centre 1, Jl. Jend. Sudirman Kav. 29-31, Jakarta",2.5,20.9,Bank Umum
+PT Bank OCBC NISP Tbk,Bank Umum,KEP-038/DIR/1941,4 April 1941,2.2%,23.5%,"OCBC NISP Tower, Jl. Prof. Dr. Satrio Kav. 25, Jakarta Selatan",2.2,23.5,Bank Umum
+PT Bank Pembangunan Daerah Jawa Barat,Bank Umum,KEP-051/DIR/1961,20 Mei 1961,3.5%,18.7%,"Jl. Naripan No. 12-14, Bandung, Jawa Barat",3.5,18.7,Bank Umum
+PT Bank DKI,Bank Umum,KEP-044/DIR/1961,11 April 1961,3.2%,19.2%,"Gedung Menara Bank DKI, Jl. Ir. H. Juanda III No.7-9, Jakarta Pusat",3.2,19.2,Bank Umum
+PT BPR Sejahtera Artha,BPR,KEP-245/BPR/2015,15 Agustus 2015,4.2%,15.3%,"Jl. Raya Bogor KM 25, Depok, Jawa Barat",4.2,15.3,BPR
+PT BPR Mitra Usaha Rakyat,BPR,KEP-312/BPR/2018,22 November 2018,5.8%,14.1%,"Jl. Gatot Subroto No. 125, Surabaya, Jawa Timur",5.8,14.1,BPR
+PT Bank Muamalat Indonesia Tbk,Bank Syariah,KEP-056/DIR/1991,1 November 1991,6.2%,13.8%,"Gedung Arthaloka, Jl. Jend. Sudirman Kav. 2, Jakarta Pusat",6.2,13.8,Bank Syariah
+PT Bank Maybank Indonesia Tbk,Bank Umum,KEP-067/DIR/1989,6 September 1989,2.7%,21.4%,"Maybank Tower, Jl. Jend. Sudirman Kav. 23, Jakarta Selatan",2.7,21.4,Bank Umum
+PT Bank Panin Tbk,Bank Umum,KEP-061/DIR/1971,17 Agustus 1971,2.4%,22.1%,"Gedung Panin Centre, Jl. Jend. Sudirman, Jakarta Selatan",2.4,22.1,Bank Umum
+PT Bank UOB Indonesia,Bank Umum,KEP-072/DIR/1956,16 April 1956,1.9%,25.2%,"UOB Plaza, Jl. MH Thamrin No. 10, Jakarta Pusat",1.9,25.2,Bank Umum
+PT Bank Mega Tbk,Bank Umum,KEP-078/DIR/1969,15 April 1969,3.4%,19.5%,"Menara Bank Mega, Jl. Kapten Tendean Kav. 12-14A, Jakarta Selatan",3.4,19.5,Bank Umum
+PT Bank Sinarmas Tbk,Bank Umum,KEP-083/DIR/1989,8 September 1989,3.7%,18.9%,"Plaza BII Menara 2, Jl. MH Thamrin No. 51, Jakarta Pusat",3.7,18.9,Bank Umum
