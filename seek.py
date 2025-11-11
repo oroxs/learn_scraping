@@ -28,36 +28,43 @@ url_login = "https://www.seek.com.au/jobs"
 driver.get(url_login)
 time.sleep(2)
 
-# # Isi email
-# print("Mengisi Keyword...")
-# email_field = driver.find_element(By.NAME, "keywords")
-# email_field.send_keys("Software Engginer")
+# Isi email
+print("Mengisi Keyword...")
+email_field = driver.find_element(By.NAME, "keywords")
+email_field.send_keys("Software Engginer")
 
-# # Isi password
-# print("Mengisi Where...")
-# password_field = driver.find_element(By.NAME, "where")
-# password_field.send_keys("Sydney")
+# Isi password
+print("Mengisi Where...")
+password_field = driver.find_element(By.NAME, "where")
+password_field.send_keys("Sydney")
 
-# # Klik tombol seek
-# print("Klik tombol seek...")
-# seek_button = driver.find_element(By.CSS_SELECTOR, "button[type='submit']")
-# seek_button.click()
-
+# Klik tombol seek
+print("Klik tombol seek...")
+seek_button = driver.find_element(By.CSS_SELECTOR, "button[type='submit']")
+seek_button.click()
+time.sleep(2)
 JOBS = []
-rows = driver.find_elements(By.XPATH, "/html/body/div[1]/div/div[6]/div/section/div[2]/div/div/div[1]/div/div/div/div/div[1]/div/div[1]/div[2]/div[2]/div[1]")
 
-for data in rows:
+# 1) Get ALL row divs (remove the trailing [1])
+rows_xpath = "/html/body/div[1]/div/div[6]/div/section/div[2]/div/div/div[1]/div/div/div/div/div[1]/div/div[1]/div[2]/div[2]/div"
 
-    title = driver.find_element(By.XPATH,'.//*[@data-automation="jobTitle"]').text
-    company = driver.find_element(By.XPATH,'.//*[@data-type="company"]').text
-    # driver.find_elements
+rows = WebDriverWait(driver, 10).until(
+    EC.presence_of_all_elements_located((By.XPATH, rows_xpath))
+)
 
-    dt_carousel = {
-        'Title' : title,
-        'Company' : company,
-    }
+# 2) Loop rows and use RELATIVE XPaths (prefix with .//)
+for idx, row in enumerate(rows, start=1):
+    try:
+        title = row.find_element(By.XPATH, ".//*[@data-automation='jobTitle']").text
+    except Exception:
+        title = ""
 
-    JOBS.append(dt_carousel)
+    try:
+        company = row.find_element(By.XPATH, ".//*[@data-type='company']").text
+    except Exception:
+        company = ""
+
+    JOBS.append({"Title": title, "Company": company})
 
 df = pd.DataFrame(JOBS)
 print(df)
